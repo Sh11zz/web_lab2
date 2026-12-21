@@ -5,5 +5,3 @@ const grades = [
   { name: "Даша", score: 88 },
   { name: "Студент_X", score: 45 }
 ];
-
-module.exports = calculateAverage;
